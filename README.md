@@ -13,7 +13,7 @@ Build a solid beginner foundation in cybersecurity, including basic Linux, netwo
 
 Cybersecurity Fundamentals-"Understand what cybersecurity is, why it is important, and what it protects."
 
-Operating System and Linux Fundamentals-""
+Operating System and Linux Fundamentals-"Learn the purpose of an operating system and understand files, directories, paths, users, and permissions."
 
 
 ## KPI 1 — Evidence
