@@ -15,6 +15,10 @@ Cybersecurity Fundamentals-"Understand what cybersecurity is, why it is importan
 
 Operating System and Linux Fundamentals-"Learn the purpose of an operating system and understand files, directories, paths, users, and permissions."
 
+Networking Basics-""
+
+
+
 
 ## KPI 1 — Evidence
 
