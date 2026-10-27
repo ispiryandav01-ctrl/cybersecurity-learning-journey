@@ -20,6 +20,8 @@ The importance of protecting information,
 Common cybersecurity threats,
 Basic security concepts"
 
+Operating System and Linux Fundamentals-""
+
 
 ## KPI 1 — Evidence
 
