@@ -9,21 +9,11 @@ I am a beginner learning cybersecurity fundamentals and building my first learni
 ## Milestone 1
 Build a solid beginner foundation in cybersecurity, including basic Linux, networking, and security concepts, and gain hands-on experience with basic security tools and document my learning in GitHub.
 
- Objectives
-
-Cybersecurity Fundamentals-"Understand what cybersecurity is, why it is important, and what it protects."
-
-Operating System and Linux Fundamentals-"Learn the purpose of an operating system and understand files, directories, paths, users, and permissions."
-
-Networking Basics-"Understand what a computer network is, what routers and switches do, and the difference between IP and MAC addresses."
-
-
-
 
 ## KPI 1 — Evidence
 
 - [ ] Mission README completed.
-- [ ] Eight daily learning records created.
+- [ ] Daily learning records created.
 - [ ] Fundamentals document completed.
 - [ ] Practical exercise report completed.
 - [ ] Final milestone review completed.
