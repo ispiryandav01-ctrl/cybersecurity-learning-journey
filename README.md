@@ -11,11 +11,15 @@ Build a solid beginner foundation in cybersecurity, including basic Linux, netwo
 
  Objectives
 
-Cybersecurity Fundamentals
+Cybersecurity Fundamentals-"
 Cybersecurity
 CIA Triad
 Threats and vulnerabilities
-Risks
+Risks, Introduction to cybersecurity
+The importance of protecting information,
+Common cybersecurity threats,
+Basic security concepts"
+
 
 ## KPI 1 — Evidence
 
