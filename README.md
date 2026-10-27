@@ -11,14 +11,7 @@ Build a solid beginner foundation in cybersecurity, including basic Linux, netwo
 
  Objectives
 
-Cybersecurity Fundamentals-"
-Cybersecurity
-CIA Triad
-Threats and vulnerabilities
-Risks, Introduction to cybersecurity
-The importance of protecting information,
-Common cybersecurity threats,
-Basic security concepts"
+Cybersecurity Fundamentals-"Understand what cybersecurity is, why it is important, and what it protects."
 
 Operating System and Linux Fundamentals-""
 
