@@ -15,7 +15,7 @@ Cybersecurity Fundamentals-"Understand what cybersecurity is, why it is importan
 
 Operating System and Linux Fundamentals-"Learn the purpose of an operating system and understand files, directories, paths, users, and permissions."
 
-Networking Basics-""
+Networking Basics-"Understand what a computer network is, what routers and switches do, and the difference between IP and MAC addresses."
 
 
 
