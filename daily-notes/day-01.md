@@ -1,4 +1,6 @@
-1. Daily Objective
+Day 1 — Introduction to Cybersecurity
+
+  1. Daily Objective
 Understand what cybersecurity is, why it is important, and what it protects.
 
 2. Topics Studied
@@ -30,17 +32,17 @@ Cybersecurity helps protect personal information, prevent unauthorized access, k
 
 The CIA Triad is a basic cybersecurity model with three important principles:
 
-- **Confidentiality:** Only authorized people should be able to access information.
-- **Integrity:** Information should remain accurate and should not be changed without permission.
-- **Availability:** Information and systems should be accessible when authorized users need them.
+- Confidentiality: Only authorized people should be able to access information.
+- Integrity: Information should remain accurate and should not be changed without permission.
+- Availability: Information and systems should be accessible when authorized users need them.
 
-### Examples
+ Examples
 
-- **Confidentiality:** Keeping my password private so other people cannot access my account.
-- **Integrity:** Making sure important information is not changed without permission.
-- **Availability:** Making sure I can access my account when I need it.
+- Confidentiality: Keeping my password private so other people cannot access my account.
+- Integrity: Making sure important information is not changed without permission.
+- Availability: Making sure I can access my account when I need it.
 
-**What I understood:** The CIA Triad helps explain the three main goals of cybersecurity: protecting information from unauthorized access, keeping it accurate, and ensuring it is available when needed.
+What I understood: The CIA Triad helps explain the three main goals of cybersecurity: protecting information from unauthorized access, keeping it accurate, and ensuring it is available when needed.
 
 
 7. Practical Activity
