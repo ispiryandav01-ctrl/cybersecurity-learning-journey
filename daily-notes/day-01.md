@@ -25,10 +25,10 @@ Cybersecurity helps protect personal information, prevent unauthorized access, k
 
 
 6. What I Learned
-1. Cybersecurity protects computers, networks, and information.
-2. Online threats can affect individuals and organizations.
-3. Good security practices help reduce risks.
-4. The CIA Triad
+  1. Cybersecurity protects computers, networks, and information.
+  2. Online threats can affect individuals and organizations.
+  3. Good security practices help reduce risks.
+  4. The CIA Triad
 
 The CIA Triad is a basic cybersecurity model with three important principles:
 
