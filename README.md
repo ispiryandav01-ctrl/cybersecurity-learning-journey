@@ -7,17 +7,15 @@ My  beginner cybersecurity learning mission, documenting security fundamentals, 
 I am a beginner learning cybersecurity fundamentals and building my first learning portfolio.
 
 ## Milestone 1
+Build a solid beginner foundation in cybersecurity, including basic Linux, networking, and security concepts, and gain hands-on experience with basic security tools and document my learning in GitHub.
 
-Demonstrate a beginner understanding of cybersecurity fundamentals and document my learning in GitHub.
+ Objectives
 
-## Eight-Day Sprint Objectives
-
-- Explain the CIA Triad.
-- Distinguish threats, vulnerabilities, and risks.
-- Understand authentication and authorization.
-- Explain hashing and encryption.
-- Complete and document a beginner-friendly practical exercise.
-- Review my progress and identify what to learn next.
+Cybersecurity Fundamentals
+Cybersecurity
+CIA Triad
+Threats and vulnerabilities
+Risks
 
 ## KPI 1 — Evidence
 
