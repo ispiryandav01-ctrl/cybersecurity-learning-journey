@@ -16,23 +16,23 @@ Understand what a computer network is, what routers and switches do, and the dif
 
 What is a network?
 
-A network is a group of connected devices that communicate and share information.
+-A network is a group of connected devices that communicate and share information.
 
 What does a router do?
 
-A router forwards data between different networks. My home router helps my devices connect to the internet.
+-A router forwards data between different networks. My home router helps my devices connect to the internet.
 
 What does a switch do?
 
-A switch connects devices within a local network and forwards data to the appropriate device.
+-A switch connects devices within a local network and forwards data to the appropriate device.
 
 What is an IP address?
 
-An IP address is a logical network address that helps data reach the correct destination across networks.
+-An IP address is a logical network address that helps data reach the correct destination across networks.
 
 What is a MAC address?
 
-A MAC address is a link-layer address used to identify a network interface on a local network.
+-A MAC address is a link-layer address used to identify a network interface on a local network.
 
  4. Network Diagram
 
