@@ -114,8 +114,8 @@ Linux commands allow me to explore the file system and inspect basic system info
    I answered the self-test questions.
    I saved my notes to GitHub.
 
- 11. Next Step
-
-Review the Linux fundamentals and continue to the next stage of my cybersecurity learning mission.
+11. What I Need to Learn Next
+  
+Learn:Networking basics. What a network is, what routers and switches do, and the difference between IP and MAC addresses.
 
 
