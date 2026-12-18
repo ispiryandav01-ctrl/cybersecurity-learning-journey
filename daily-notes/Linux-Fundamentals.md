@@ -1,4 +1,4 @@
- Day 2 — Operating System and Linux Fundamentals
+  Operating System and Linux Fundamentals
  1. Daily Objective
 
 Learn the purpose of an operating system and understand files, directories, paths, users, and permissions.
