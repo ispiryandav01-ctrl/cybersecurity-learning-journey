@@ -8,6 +8,14 @@ I started this project to build a strong foundation in cybersecurity, develop pr
 
 This repository serves as my learning journal and cybersecurity portfolio, containing notes, practical reports, and evidence of completed milestones.
 
+## Learning Documentation
+
+- [Cybersecurity Introduction](daily-notes/Cybersecurity-Introduction.md)
+- [Linux Fundamentals](daily-notes/Linux-Fundamentals.md)
+- [Networking Basics](daily-notes/Networking-Basics.md)
+- [Milestone 1 Review](milestone-1-review.md)
+- [Practical Exercises](practical-exercises.md)
+
 ## Mission 1 — Cybersecurity Foundations
 
 **Status:** Completed
