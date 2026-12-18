@@ -1,4 +1,4 @@
-Day 1 — Introduction to Cybersecurity
+Introduction to Cybersecurity
 
   1. Daily Objective
 Understand what cybersecurity is, why it is important, and what it protects.
