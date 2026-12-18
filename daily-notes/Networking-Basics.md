@@ -1,4 +1,4 @@
-Day 3 — Networking Basics
+Networking Basics
 
 1. Daily Objective
 
